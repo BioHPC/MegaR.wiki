@@ -4,8 +4,7 @@ An interactive machine learning interface for metagenomic analysis. The tool is 
 
 **Prerequisite**
 
-R :https://www.r-p
-roject.org/
+R :https://www.r-project.org/
 
 Machine learning has been a very interesting field which has been utilized in many fields from biomedical imaging to business analytics. Machine learning is stipulated to be a strong tool for diagnostics and even for determining therapeutics in future as we move to personalized medicine. 
 
