@@ -11,8 +11,14 @@ MegaR provides an unprecedented opportunity to develop  machine learning models 
 
 The general workflow is mentioned below.
 **Data Input**
-![]([[https://github.com/username/megaR/screenshoot/data_upload.png|alt=octocat]])
 
+![megaR]([[https://github.com/BioHPC/megaR/screenshoot/data_upload.png)
+
+<br/>
+
+![Alt text](/screenshot/data_upload.png?raw=true "Screeshot")
+
+<br/>
 
 **Data Preprocessing**
 **Model Development**
