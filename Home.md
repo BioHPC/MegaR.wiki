@@ -11,6 +11,12 @@ MegaR provides an unprecedented opportunity to develop  machine learning models 
 
 The general workflow is mentioned below.
 **Data Input**
+<br/>
+
+![Alt text](/screenshot/data_upload.png?raw=true "Screeshot")
+
+<br/>
+
 **Data Preprocessing**
 **Model Development**
 **Prediction**
