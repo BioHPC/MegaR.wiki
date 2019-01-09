@@ -1,6 +1,6 @@
 Welcome to the megaR wiki!
 
-An interactive machine learning interface for metagenomic analysis for identification and prediction of disease sample. 
+An user-friendly interactive machine learning interface for metagenomic analysis to identify and predict disease sample accurately.
 ----
 **Pre-requisites:**
 
