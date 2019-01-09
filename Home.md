@@ -1,7 +1,9 @@
 Welcome to the megaR wiki!
 
 An interactive machine learning interface for metagenomic analysis. The tool is available as RShiny app that one can run in any pc in R. 
+
 ----
+
 **Pre-requisites:**
 
 * R version
