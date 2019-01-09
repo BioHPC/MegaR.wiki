@@ -1,10 +1,16 @@
 Welcome to the megaR wiki!
 
 An interactive machine learning interface for metagenomic analysis. The tool is available as RShiny app that one can run in any pc in R. 
-
+----
 **Prerequisite**
 
-R :https://www.r-project.org/
+* R version
+    * Download R (>3.4.0) version from CRAN.
+    * Windows: https://cran.r-project.org/bin/windows/base/
+    * Mac OS X: https://cran.r-project.org/bin/macosx/
+    * Linux: https://cran.r-project.org/bin/linux/
+
+* Libraries
 
 Machine learning has been a very interesting field which has been utilized in many fields from biomedical imaging to business analytics. Machine learning is stipulated to be a strong tool for diagnostics and even for determining therapeutics in future as we move to personalized medicine. 
 
