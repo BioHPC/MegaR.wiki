@@ -18,9 +18,9 @@ Machine learning has been a very interesting field which has been utilized in ma
 
 MegaR provides an unprecedented opportunity to develop  machine learning models from metagenomic data available publicly as well as to perform do classification of data based on the optimal model we developed. Currently megaR can handle input from metaphlan and develop random forest models and do the prediction. 
 
-The general workflow is mentioned below.
+The general workflow is described in below.
 
-https://github.com/BioHPC/megaR/blob/master/screenshots/Interface.png
+[[https://github.com/BioHPC/megaR/blob/master/screenshots/Interface.png]]
 
 **Data Input**
 
